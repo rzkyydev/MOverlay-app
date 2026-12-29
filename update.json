@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "channel": "premium",
+  "version": "0.46.0",
+  "publishedAt": "2026-12-29T13:23:34.939Z",
+  "notes": "Fix tombol/login/logout/hubungkan lagi dan auto-update app Premium server-fetch.",
+  "assets": {
+    "android": {
+      "name": "MOverlay-0.46.0.apk",
+      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.0/MOverlay-0.46.0.apk",
+      "sha256": "93ff651628f0052d1a13b0e7c479a2dafaaf9cb39834f837daef1bcc6740a93a",
+      "size": 32199775
+    },
+    "windows": {
+      "name": "MOverlay_0.46.0_x64-setup.exe",
+      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.0/MOverlay_0.46.0_x64-setup.exe",
+      "sha256": "73fa1460b7914d21c0d8e46df58c0956aa99070cd6c77af7a61ebd711fbaa7d8",
+      "size": 25187877
+    }
+  }
+}
