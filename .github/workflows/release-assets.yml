@@ -1,0 +1,49 @@
+name: release-assets
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-assets.yml', 'update.json', 'update.json.sig']
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download premium installers and verify manifest hashes
+        run: |
+          set -euo pipefail
+          version=$(python3 -c "import json; print(json.load(open('update.json'))['version'])")
+          curl -fL https://moverlay.rzkyydev.biz.id/download/android -o "MOverlay-${version}.apk"
+          curl -fL https://moverlay.rzkyydev.biz.id/download/windows -o "MOverlay_${version}_x64-setup.exe"
+          python3 - <<'PY'
+          import json, hashlib, pathlib
+          m = json.load(open('update.json'))
+          for a in m['assets'].values():
+              b = pathlib.Path(a['name']).read_bytes()
+              assert len(b) == a['size'], (a['name'], len(b), a['size'])
+              assert hashlib.sha256(b).hexdigest() == a['sha256'], a['name']
+          print('hash ok', m['version'])
+          PY
+      - name: create or update release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(python3 -c "import json; print(json.load(open('update.json'))['version'])")
+          notes=$(python3 -c "import json; print(json.load(open('update.json'))['notes'])")
+          if ! gh release view "v${version}" >/dev/null 2>&1; then
+            gh release create "v${version}" \
+              --title "MOverlay Premium ${version}" \
+              --notes "MOverlay Premium server-fetch untuk Android dan Windows.
+
+          - ${notes}
+          - Trial/Premium mengikuti akun Google
+
+          Download juga tersedia di https://moverlay.rzkyydev.biz.id"
+          fi
+          gh release upload "v${version}" \
+            "MOverlay-${version}.apk" \
+            "MOverlay_${version}_x64-setup.exe" \
+            update.json update.json.sig --clobber

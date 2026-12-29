@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "channel": "premium",
+  "version": "0.46.1",
+  "publishedAt": "2026-12-29T13:59:51.811Z",
+  "notes": "Fix keamanan app Premium: auto-update Android, validasi manifest, kode connect 8 karakter, dan proteksi server lokal.",
+  "assets": {
+    "android": {
+      "name": "MOverlay-0.46.1.apk",
+      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.1/MOverlay-0.46.1.apk",
+      "sha256": "5c2743c6e1450b05ca34129d3f38db618378ee41a3a59586c686f5cb4464b6a7",
+      "size": 32191260
+    },
+    "windows": {
+      "name": "MOverlay_0.46.1_x64-setup.exe",
+      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.1/MOverlay_0.46.1_x64-setup.exe",
+      "sha256": "7000429a78236b3de590934d831cccd3db8f5dffca280a7b7db9807ab489fe7f",
+      "size": 25605066
+    }
+  }
+}
