@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "channel": "premium",
-  "version": "0.46.4",
-  "publishedAt": "2026-12-30T12:12:31.775Z",
-  "notes": "Fix app Premium belum login: form tambah akun tidak lagi tampil sebelum Google terhubung (sebelumnya error Please sign in first), tombol Lewati hanya untuk Lifetime. Fetch tetap dari server MOverlay.",
+  "version": "0.46.5",
+  "publishedAt": "2026-12-30T12:29:55.491Z",
+  "notes": "UI akun dirapikan: cek update jadi icon kecil, tombol bawah sejajar, teks Premium fetch server diperbaiki (sebelumnya salah tampil teks Lifetime).",
   "assets": {
     "android": {
-      "name": "MOverlay-0.46.4.apk",
-      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.4/MOverlay-0.46.4.apk",
-      "sha256": "6d7aa9667ad4629ce165b5eb74b29d059ad20ee4bdb44c2ccec2bfc52941d3a3",
-      "size": 32199600
+      "name": "MOverlay-0.46.5.apk",
+      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.5/MOverlay-0.46.5.apk",
+      "sha256": "6e3b7a49b027cb10c567626e10874d57a090d42dfc38d6bb7e78ec020be6fdd4",
+      "size": 32200524
     },
     "windows": {
-      "name": "MOverlay_0.46.4_x64-setup.exe",
-      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.4/MOverlay_0.46.4_x64-setup.exe",
-      "sha256": "f62c00d3959121fb38cd2fa471809724de2f490c3c3509248752d2a55a3d1b6e",
-      "size": 25612974
+      "name": "MOverlay_0.46.5_x64-setup.exe",
+      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.5/MOverlay_0.46.5_x64-setup.exe",
+      "sha256": "1bac772f242a27e71cec061edde47b13b5fad2d7ea1d8bb75ef1e328ded9725d",
+      "size": 25603556
     }
   }
 }
