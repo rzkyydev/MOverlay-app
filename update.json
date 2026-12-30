@@ -1,21 +1,21 @@
 {
   "schema": 1,
   "channel": "premium",
-  "version": "0.46.6",
-  "publishedAt": "2026-12-30T12:52:46.101Z",
-  "notes": "Login ML dan pengecekan ID di app Premium diperbaiki: captcha web tidak lagi dipasang di localhost, validator dan kode inbox diproses server MOverlay.",
+  "version": "0.47.2",
+  "publishedAt": "2026-12-30T18:21:16.977Z",
+  "notes": "Captcha Premium diperbaiki: verifikasi tidak lagi gagal karena perbedaan IP, captcha tidak dirender di localhost app, dan retry verifikasi dibatasi agar tidak loop.",
   "assets": {
     "android": {
-      "name": "MOverlay-0.46.6.apk",
-      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.6/MOverlay-0.46.6.apk",
-      "sha256": "0debc40ad414a2c746ae554e6c3599eb6aaf62aea6fcbb439c6c2b175e3c5466",
-      "size": 32201201
+      "name": "MOverlay-0.47.2.apk",
+      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.47.2/MOverlay-0.47.2.apk",
+      "sha256": "845e5a9654da8c2c13d199c42db7f4a35f6bcb19abc02a7fd15b60fe44d2591b",
+      "size": 32201507
     },
     "windows": {
-      "name": "MOverlay_0.46.6_x64-setup.exe",
-      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.46.6/MOverlay_0.46.6_x64-setup.exe",
-      "sha256": "71eb61df870b552f4957a60544c348047698fec528a9350342c3dac717763bdf",
-      "size": 25607295
+      "name": "MOverlay_0.47.2_x64-setup.exe",
+      "url": "https://github.com/rzkyydev/MOverlay-app/releases/download/v0.47.2/MOverlay_0.47.2_x64-setup.exe",
+      "sha256": "1b284d79385bec8d536bfea0ea546f6d4c34cd83e24ae23404fca9e4b5ae818a",
+      "size": 25614453
     }
   }
 }
